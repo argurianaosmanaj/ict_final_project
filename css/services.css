@@ -1,0 +1,480 @@
+:root {
+    /* Colors */
+    --primary-one: #ff598e;
+    --primary-two: #9739ca;
+    --body-color: #9739ca;
+    --heading-color: #FFFFFF;
+    --paragraph-color: #a7a8ab;
+    --body-bg-black: #050610;
+    --section-bg-color: #12142b;
+    /* Fonts */
+    --main-font: 'Jost', sans-serif;
+}
+.services-section {
+    padding: 150px 100px;
+    background-color: var(--section-bg-color);
+    color: var(--heading-color);
+}
+
+.services-header h2 {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    color: var(--primary-one);
+    margin-bottom: 10px;
+}
+
+.services-header h1 {
+    font-size: 2.5rem;
+    line-height: 1.4;
+    margin-bottom: 30px;
+}
+
+.gradient-text {
+    background: linear-gradient(to right, var(--primary-one), var(--primary-two));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background-color: #1a1c2c;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.service-icon {
+    width: 60px;
+    height: 60px;
+    background-color: var(--primary-one);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.service-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: var(--heading-color);
+}
+
+.service-content p {
+    font-size: 0.9rem;
+    color: var(--paragraph-color);
+}
+
+.services-footer {
+    margin-top: 30px;
+}
+
+.services-footer .btn-primary {
+    padding: 10px 20px;
+    background: linear-gradient(to right, var(--primary-one), var(--primary-two));
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.services-footer .btn-primary:hover {
+    background: linear-gradient(to left, var(--primary-two), var(--primary-one));
+}
+.app-development-section {
+    padding: 50px 100px;
+    background-color: var(--section-bg-color);
+    color: var(--heading-color);
+}
+
+.app-development-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.app-development-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app-development-image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.app-development-content {
+    flex: 2;
+}
+
+.app-development-content h1 {
+    font-size: 2.5rem;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.gradient-text {
+    background: linear-gradient(to right, var(--primary-one), var(--primary-two));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.app-development-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: var(--paragraph-color);
+}
+.app-development-offerings {
+    padding: 50px 100px;
+    background-color: var(--section-bg-color);
+    color: var(--heading-color);
+}
+
+.offerings-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.offerings-left {
+    flex: 2;
+}
+
+.offerings-left h1 {
+    font-size: 2.5rem;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.offerings-left p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: var(--paragraph-color);
+}
+
+.offerings-right {
+    flex: 1;
+    background-color: #1a1c2c;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.offerings-right h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: var(--primary-one);
+}
+
+.offerings-right ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.offerings-right ul li {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: var(--paragraph-color);
+}
+
+.offerings-right ul li strong {
+    color: var(--heading-color);
+}
+
+.offerings-right .btn-primary {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: linear-gradient(to right, var(--primary-one), var(--primary-two));
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.offerings-right .btn-primary:hover {
+    background: linear-gradient(to left, var(--primary-two), var(--primary-one));
+}
+.how-it-works {
+    padding: 50px 100px;
+    background-color: var(--section-bg-color);
+    color: var(--heading-color);
+}
+
+.how-it-works-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.how-it-works-left {
+    flex: 1;
+}
+
+.how-it-works-left h2 {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    color: var(--primary-one);
+    margin-bottom: 10px;
+}
+
+.how-it-works-left h1 {
+    font-size: 2.5rem;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.gradient-text {
+    background: linear-gradient(to right, var(--primary-one), var(--primary-two));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.how-it-works-left p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: var(--paragraph-color);
+}
+
+.how-it-works-left .btn-primary {
+    padding: 10px 20px;
+    background: linear-gradient(to right, var(--primary-one), var(--primary-two));
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.how-it-works-left .btn-primary:hover {
+    background: linear-gradient(to left, var(--primary-two), var(--primary-one));
+}
+
+.how-it-works-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.step {
+    background-color: #1a1c2c;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.step h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: var(--primary-one);
+}
+
+.step p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--paragraph-color);
+}
+.faq-section {
+    padding: 50px 100px;
+    background-color: var(--section-bg-color);
+    color: var(--heading-color);
+}
+
+.faq-header h2 {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    color: var(--primary-one);
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.faq-header h1 {
+    font-size: 2.5rem;
+    line-height: 1.4;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.gradient-text {
+    background: linear-gradient(to right, var(--primary-one), var(--primary-two));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.faq-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.faq-item {
+    background-color: #1a1c2c;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 20px;
+    background: none;
+    border: none;
+    color: var(--heading-color);
+    font-size: 1.2rem;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.faq-toggle {
+    font-size: 1.5rem;
+    color: var(--primary-one);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 20px;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--paragraph-color);
+    transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.faq-item.open .faq-answer {
+    max-height: 300px; 
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .services-section,
+    .app-development-section,
+    .app-development-offerings,
+    .how-it-works,
+    .faq-section {
+        padding: 30px 8px;
+    }
+    .services-header {
+        padding-top: 40px;
+    }
+
+    .services-header h1,
+    .app-development-content h1,
+    .offerings-left h1,
+    .how-it-works-left h1,
+    .faq-header h1 {
+        font-size: 1.4rem;
+        line-height: 1.2;
+    }
+
+    .services-header h2,
+    .how-it-works-left h2,
+    .faq-header h2 {
+        font-size: 1rem;
+    }
+
+    .services-list,
+    .faq-container,
+    .how-it-works-container,
+    .offerings-container,
+    .app-development-container {
+        flex-direction: column !important;
+        gap: 18px;
+    }
+
+    .service-item,
+    .step,
+    .faq-item,
+    .offerings-right,
+    .app-development-image img {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .service-icon {
+        width: 60px;
+        height: 44px;
+        font-size: 1.1rem;
+    }
+
+    .about-image,
+    .app-development-image img {
+        max-width: 180px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .service-content h3,
+    .step h3,
+    .faq-question {
+        font-size: 1.05rem;
+    }
+
+    .service-content p,
+    .step p,
+    .faq-answer,
+    .offerings-left p,
+    .offerings-right ul li,
+    .app-development-content p {
+        font-size: 0.98rem;
+    }
+
+    .offerings-right,
+    .step,
+    .faq-item {
+        padding: 14px;
+    }
+
+    .services-footer {
+        margin-top: 18px;
+    }
+
+    .services-footer .btn-primary,
+    .offerings-right .btn-primary,
+    .how-it-works-left .btn-primary {
+        width: 100%;
+        padding: 10px 0;
+        font-size: 1rem;
+    }
+}

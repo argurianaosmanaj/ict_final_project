@@ -1,0 +1,48 @@
+:root {
+    /* Colors */
+    --primary-one: #ff598e;
+    --primary-two: #9739ca;
+    --body-color: #9739ca;
+    --heading-color: #FFFFFF;
+    --paragraph-color: #a7a8ab;
+    --body-bg-black: #050610;
+    --section-bg-color: #12142b;
+    /* Fonts */
+    --main-font: 'Jost', sans-serif;
+}
+
+.cookie-popup {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--section-bg-color, #12142b);
+    color: var(--heading-color, #fff);
+    padding: 18px 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    box-shadow: 0 -2px 16px rgba(0,0,0,0.15);
+    transition: opacity 0.3s;
+}
+.cookie-popup-content {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+.cookie-popup a {
+    color: var(--primary-one, #ff598e);
+    text-decoration: underline;
+}
+.cookie-popup .btn-primary {
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 1rem;
+    margin-left: 10px;
+}
+.cookie-popup.hide {
+    opacity: 0;
+    pointer-events: none;
+}

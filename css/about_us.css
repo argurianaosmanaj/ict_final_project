@@ -1,0 +1,278 @@
+.about-us {
+    padding: 150px 100px;
+    background-color: var(--section-bg-color);
+    color: var(--heading-color);
+}
+
+.about-header h1 {
+    font-size: 2.5rem;
+    line-height: 1.4;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.gradient-text {
+    background: linear-gradient(to right, var(--primary-one), var(--primary-two));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
+}
+
+.about-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 50px;
+    margin-top: 130px;
+}
+
+.about-left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-image {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-right {
+    flex: 2;
+}
+
+.about-section {
+    margin-bottom: 30px;
+}
+
+.about-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: var(--primary-one);
+}
+
+.about-section p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: var(--paragraph-color);
+}
+
+.mission-vision {
+    padding: 50px 100px;
+    background-color: var(--section-bg-color);
+    color: var(--heading-color);
+}
+
+.mission-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.experience {
+    text-align: center;
+}
+
+.experience h1 {
+    font-size: 5rem;
+    color: var(--primary-one);
+    margin-bottom: 10px;
+}
+
+.experience p {
+    font-size: 1rem;
+    text-transform: uppercase;
+    color: var(--paragraph-color);
+}
+
+.mission-title h1 {
+    font-size: 2.5rem;
+    line-height: 1.4;
+    text-align: left;
+}
+
+.gradient-text {
+    background: linear-gradient(to right, var(--primary-one), var(--primary-two));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.mission-content {
+    display: flex;
+    gap: 50px;
+}
+
+.mission-left,
+.mission-right {
+    flex: 1;
+}
+
+.mission-left h2,
+.mission-right h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: var(--primary-one);
+}
+
+.mission-left p,
+.mission-right p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: var(--paragraph-color);
+}
+
+.stats-section {
+    padding: 50px 100px;
+    background-color: var(--section-bg-color);
+    color: var(--heading-color);
+    text-align: center;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    flex: 1;
+    min-width: 150px;
+}
+
+.stat-item h1 {
+    font-size: 3rem;
+    color: var(--primary-one);
+    margin-bottom: 10px;
+}
+
+.stat-item p {
+    font-size: 1rem;
+    color: var(--paragraph-color);
+    text-transform: uppercase;
+}
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+    .about-us,
+    .mission-vision,
+    .stats-section {
+        padding: 80px 30px;
+    }
+    .about-content,
+    .mission-content {
+        gap: 30px;
+    }
+    .about-image {
+        width: 320px;
+        height: 320px;
+    }
+    .experience h1 {
+        font-size: 3.5rem;
+    }
+    .mission-title h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .about-content,
+    .mission-content,
+    .mission-header,
+    .stats-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+    .about-left,
+    .about-right,
+    .mission-left,
+    .mission-right {
+        width: 100%;
+        padding: 0;
+    }
+    .about-image {
+        width: 180px;
+        height: 180px;
+        margin-bottom: 20px;
+    }
+    .about-header h1,
+    .mission-title h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    .about-section h2,
+    .mission-left h2,
+    .mission-right h2 {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+    .about-section p,
+    .mission-left p,
+    .mission-right p {
+        font-size: 0.98rem;
+        text-align: center;
+    }
+    .experience h1 {
+        font-size: 2.2rem;
+    }
+    .stats-section {
+        padding: 30px 10px;
+    }
+    .stat-item h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-us,
+    .mission-vision,
+    .stats-section {
+        padding: 18px 5px;
+    }
+    .about-header h1,
+    .mission-title h1 {
+        padding-top: 70px;
+        font-size: 2rem;
+    }
+    .about-image {
+        width: 150px;
+        height: 150px;
+    }
+    .about-section h2,
+    .mission-left h2,
+    .mission-right h2 {
+        font-size: 1rem;
+    }
+    .about-section p,
+    .mission-left p,
+    .mission-right p,
+    .stat-item p {
+        font-size: 0.92rem;
+    }
+    .experience h1 {
+        font-size: 2rem;
+    }
+    .stat-item h1 {
+        font-size: 2.5rem;
+    }
+    .stats-container {
+        gap: 10px;
+    }
+}

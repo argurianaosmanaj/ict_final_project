@@ -1,0 +1,41 @@
+:root {
+    /* Colors */
+    --primary-one: #ff598e;
+    --primary-two: #9739ca;
+    --body-color: #9739ca;
+    --heading-color: #FFFFFF;
+    --paragraph-color: #a7a8ab;
+    --body-bg-black: #050610;
+    --section-bg-color: #12142b;
+    /* Fonts */
+    --main-font: 'Jost', sans-serif;
+}
+
+.scroll-up {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(to right, var(--primary-one), var(--primary-two));
+    color: var(--heading-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1000;
+}
+
+.scroll-up i {
+    font-size: 1.5rem;
+}
+
+.scroll-up.show {
+    opacity: 1;
+    visibility: visible;
+}
